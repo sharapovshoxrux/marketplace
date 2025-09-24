@@ -1,70 +1,73 @@
-# Getting Started with Create React App
+# React Marketplace
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A simple e-commerce demo built with **Create React App**.  
+Loads mock product data on first run.  
+Features search, category filter, price filter, sorting, and a cart with localStorage.
 
-## Available Scripts
+## Live Demo
+[https://sharapovshoxrux.github.io/marketplace/](https://sharapovshoxrux.github.io/marketplace/)
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## Features
+- Clean light design
+- Product grid with images and ratings
+- Search, sort, and price range filters
+- Slide-in cart with add / remove / clear
+- Mock data only, no backend required
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Folder Structure
+marketplace/
+src/
+components/
+ProductCard.jsx
+ProductGrid.jsx
+Filters.jsx
+CartDrawer.jsx
+data/
+mock.js
+App.js
+index.js
+index.css
+public/
+package.json
 
-### `npm test`
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## Local Development
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Clone the repo and start the dev server:
+```bash
+git clone https://github.com/sharapovshoxrux/marketplace.git
+cd marketplace
+npm install
+npm start
+Open http://localhost:3000 in your browser.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Deployment to GitHub Pages
+The site is served from the gh-pages branch.
+Make code changes and commit:
+git add .
+git commit -m "update feature"
+git push
+Deploy the new build:
+npm run deploy
+This rebuilds the app and updates
+https://sharapovshoxrux.github.io/marketplace/.
+Customization
+Edit src/data/mock.js to add or change products.
+Adjust styles in src/index.css to match your branding.
+Add new components inside src/components.
+License
+MIT
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Save this as **README.md** in the root of your repository and commit:
+```bash
+git add README.md
+git commit -m "add project readme"
+git push
