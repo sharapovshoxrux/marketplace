@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/marketplace/static/css/main.3f9a92ad.css",
+    "main.js": "/marketplace/static/js/main.ea713838.js",
+    "static/js/453.da6d92a0.chunk.js": "/marketplace/static/js/453.da6d92a0.chunk.js",
+    "index.html": "/marketplace/index.html",
+    "main.3f9a92ad.css.map": "/marketplace/static/css/main.3f9a92ad.css.map",
+    "main.ea713838.js.map": "/marketplace/static/js/main.ea713838.js.map",
+    "453.da6d92a0.chunk.js.map": "/marketplace/static/js/453.da6d92a0.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3f9a92ad.css",
+    "static/js/main.ea713838.js"
+  ]
+}
